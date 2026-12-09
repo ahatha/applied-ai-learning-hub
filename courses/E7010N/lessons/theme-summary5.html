@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+
+<html data-asset-base="../../../assets/" data-path-depth="3" lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Theme 5 Summary — The Dark Side of AI: Managing Business Threats | E7010N | Applied AI Programme Hub</title>
+<meta content="Simple Theme 5 study guide with analogies, examples and concepts for E7010N — The Dark Side of AI: Managing Business Threats." name="description"/>
+<meta content="#0f6b63" name="theme-color"/>
+<link href="../../../assets/icons/favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&amp;family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&amp;display=swap" rel="stylesheet"/>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" referrerpolicy="no-referrer" rel="stylesheet"/>
+<script>
+    (function () {
+      try {
+        var stored = localStorage.getItem("aailh-theme");
+        var theme = stored === "light" || stored === "dark"
+          ? stored
+          : (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+        document.documentElement.setAttribute("data-theme", theme);
+        var font = localStorage.getItem("aailh-font");
+        if (font === "plex" || font === "literata" || font === "lora" || font === "newsreader") {
+          document.documentElement.setAttribute("data-font", font);
+        }
+      } catch (e) {
+        document.documentElement.setAttribute("data-theme", "light");
+      }
+    })();
+  </script>
+<link href="../../../assets/css/main.css" rel="stylesheet"/>
+<link href="../../../assets/css/components.css" rel="stylesheet"/>
+<link href="../../../assets/css/responsive.css" rel="stylesheet"/>
+<link href="../../../assets/css/course-notes.css" rel="stylesheet"/>
+<style>
+/* Self-contained summary formatting: retains the hub's existing shared layout. */
+:root {--summary-accent:#0f6b63}
+.summary-theme-switch {display:flex;flex-wrap:wrap;gap:8px;margin:0 0 24px}
+.summary-theme-switch a {text-decoration:none;color:inherit;border:1px solid #becdca;border-radius:20px;padding:7px 12px;font-size:.81rem;font-weight:600;background:transparent}
+.summary-theme-switch a[aria-current="page"] {background:#0f6b63;color:#fff;border-color:#0f6b63}
+.summary-intro {border-left:4px solid #0f6b63;background:rgba(15,107,99,.055);padding:16px 19px;margin:20px 0 26px;border-radius:0 12px 12px 0}
+.summary-simple {border:1px solid #c8dcd7;background:rgba(15,107,99,.035);padding:16px 20px;margin:14px 0 26px;border-radius:12px}
+.summary-simple p {margin:0}
+.summary-simple .kicker {text-transform:uppercase;letter-spacing:.08em;font-size:.72rem;font-weight:800;color:#0f6b63;margin-bottom:8px}
+.summary-analogy {border:1px solid #d5dfe0;border-radius:15px;padding:22px 24px;margin:25px 0 32px}
+.summary-analogy h2 {margin-top:0}
+.summary-analogy .mini-kicker {color:#0f6b63;font-weight:700;font-size:.77rem;letter-spacing:.065em;text-transform:uppercase}
+.summary-concept {margin:30px 0 35px}
+.summary-concept h2 {margin-top:0}
+.summary-concept p {line-height:1.75}
+.summary-concept table {width:100%;border-collapse:collapse;font-size:.94rem;display:table}
+.summary-concept th,.summary-concept td {border:1px solid #d2dddd;padding:11px 12px;text-align:left;vertical-align:top}
+.summary-concept thead {background:rgba(15,107,99,.08)}
+.summary-concept li {margin:7px 0;line-height:1.65}
+.summary-remember {border-radius:11px;background:rgba(15,107,99,.07);border:1px solid #bcd6cf;padding:10px 18px;margin:18px 0}
+.summary-remember p {margin:6px 0}
+.summary-takeaway {background:#0f6b63;color:#fff;padding:19px 22px;margin:32px 0;border-radius:13px}
+.summary-takeaway p {color:#fff;margin:3px 0;line-height:1.65}
+.summary-bosch {border:1px solid #cad7d4;border-radius:12px;padding:17px 20px;margin:25px 0}
+.summary-bosch h2 {margin:0 0 8px}
+.summary-bosch p {margin:0}
+.summary-footer-actions {display:flex;flex-wrap:wrap;gap:12px;margin:25px 0 32px}
+.summary-footer-actions a {padding:9px 14px;border:1px solid #aebfbb;border-radius:8px;text-decoration:none;color:inherit;font-weight:600}
+.summary-disclaimer {font-size:.82rem;opacity:.72;margin-top:30px}
+.summary-course-label {font-size:.78rem;letter-spacing:.05em;text-transform:uppercase;color:#0f6b63;font-weight:700}
+@media (max-width:700px){.summary-analogy{padding:16px}.summary-concept table{font-size:.82rem}.summary-theme-switch a{font-size:.72rem;padding:6px 9px}}
+@media print {.summary-theme-switch,.summary-footer-actions,.sidebar,.site-header,.site-footer{display:none!important}.summary-takeaway{color:#000!important;background:#fff!important;border:1px solid #999}.summary-takeaway p{color:#000!important}.summary-concept{break-inside:avoid}.notes-article{width:100%!important}}
+</style></head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+<div class="container site-header__inner site-header__inner--simple">
+<a class="brand" href="../../../index.html">
+<span aria-hidden="true" class="brand__mark">AI</span>
+<span class="brand__text">Applied AI Programme Hub<small>LTU Applied AI · 2026–2028</small></span>
+</a>
+<button aria-label="Toggle colour theme" class="theme-toggle" id="theme-toggle" type="button">
+<i aria-hidden="true" class="fa-solid fa-sun theme-toggle__icon theme-toggle__icon--light"></i>
+<i aria-hidden="true" class="fa-solid fa-moon theme-toggle__icon theme-toggle__icon--dark"></i>
+</button>
+</div>
+</header>
+<nav data-active="theme5" data-course="E7010N" data-home-href="../index.html" id="lesson-nav" data-lessons='[{"id":"home","href":"../index.html","label":"E7010N"},{"id":"lesson1","href":"lesson1.html","label":"Intro"},{"id":"theme1","href":"theme1.html","label":"Theme 1"},{"id":"theme2","href":"theme2.html","label":"Theme 2"},{"id":"theme3","href":"theme3.html","label":"Theme 3"},{"id":"theme4","href":"theme4.html","label":"Theme 4"},{"id":"theme5","href":"theme5.html","label":"Theme 5"}]'></nav>
+<main class="site-main" id="main">
+<div class="course-notes" id="top">
+<div class="layout">
+<aside class="sidebar">
+<div class="brand">E7010N</div>
+<div class="sub">Artificial Intelligence and Business Development</div>
+<nav><a href="#top">Start</a><a href="#analogy">Everyday analogy</a><a href="#concept-1">Concept 1: Algorithmic bias</a><a href="#concept-2">Concept 2: Job displacement</a><a href="#concept-3">Concept 3: Privacy violations</a><a href="#concept-4">Concept 4: The black-box problem</a><a href="#concept-5">Concept 5: Responsible AI versus AI governance</a><a href="#bosch">Bosch connection</a></nav>
+</aside>
+<article class="notes-article"><header><div class="eyebrow">Luleå University of Technology · E7010N</div><div class="summary-course-label">Simple explanation · Theme 5</div><h1>Theme 5: The Dark Side of AI: Managing Business Threats</h1><p class="lead">Understand the key concepts through everyday analogies and examples</p><div class="meta">3 December 2026 · Companion to the detailed <a href="theme5.html">Theme 5 lesson</a></div></header><nav aria-label="Navigate between theme summaries" class="summary-theme-switch"><a href="theme-summary1.html">1. Opportunities</a><a href="theme-summary2.html">2. Readiness</a><a href="theme-summary3.html">3. Business models</a><a href="theme-summary4.html">4. Ecosystems</a><a aria-current="page" href="theme-summary5.html">5. Responsible AI</a></nav><div class="summary-intro"><strong>How this fits into the course:</strong> The five themes connect to one another: identify a promising AI opportunity, assess readiness, make the business model viable, coordinate partners, and manage risks. Each perspective may need to be revisited as a project develops.</div><div class="summary-simple"><div class="kicker">Simple meaning</div><p>AI can bring major benefits but can also create harm when organizations deploy it carelessly or rely on it too much.</p></div><section class="summary-analogy" id="analogy"><h2>Analogy: Hiring a very fast employee</h2><p>Imagine you hire an employee who can process 10,000 applications every minute.</p>
+<p>Sounds wonderful.</p>
+<p>But suppose that employee sometimes makes unfair decisions, reveals private customer information, and cannot explain why an application was rejected.</p>
+<p>Speed alone would not make this a good employee.</p>
+<p>The same is true of AI.</p>
+</section><section class="summary-concept" id="concept-1"><h2>Concept 1: Algorithmic bias</h2><p>AI can learn undesirable patterns from the data used to train it.</p>
+<p>Suppose a company historically employed mostly men in technical positions.</p>
+<p>An AI recruitment system trained on those historical decisions might begin ranking male applicants more favorably, even when qualified female applicants apply.</p>
+<p>The lecture cites Amazon's experimental recruitment system as an example of this risk.</p>
+<p><strong>Analogy:</strong> If a student learns from a textbook containing incorrect answers, the student can confidently repeat those mistakes.</p>
+<p>AI may reproduce bias rather than independently recognize it as unfair.</p>
+</section><section class="summary-concept" id="concept-2"><h2>Concept 2: Job displacement</h2><p>AI can automate tasks previously performed by humans.</p>
+<p>But the lecture also discusses reskilling, upskilling and new roles.</p>
+<p>For example, when a factory introduces AI visual inspection, the inspector's work may change from examining every product to investigating difficult cases and monitoring the AI system.</p>
+<p>Whether this produces job losses, redesigned jobs or new opportunities depends on how the organization implements the change.</p>
+</section><section class="summary-concept" id="concept-3"><h2>Concept 3: Privacy violations</h2><p>AI systems may depend on large amounts of personal or operational information.</p>
+<p>Imagine a shopping application uses AI to analyze customer purchases and preferences.</p>
+<p>Personalization can be useful. But collecting sensitive information without proper safeguards can violate privacy and damage trust.</p>
+<p>The slides discuss facial recognition surveillance, targeted marketing and devices collecting data without users fully understanding it.</p>
+</section><section class="summary-concept" id="concept-4"><h2>Concept 4: The black-box problem</h2><p>Input data</p>
+<p>AI model</p>
+<p>Reason unclear</p>
+<p>Decision</p>
+<p>Imagine an AI system rejects someone's loan application.</p>
+<p>The customer asks, "Why was I rejected?"</p>
+<p>The bank replies, "We don't know. The AI decided."</p>
+<p>That's a problem of explainability and accountability.</p>
+<p>The slides emphasize <strong>Explainable AI (XAI)</strong>, which aims to make AI decisions understandable to humans, and auditability, which makes it possible to review the system's behavior.</p>
+</section><section class="summary-concept" id="concept-5"><h2>Concept 5: Responsible AI versus AI governance</h2><p>This is an important distinction.</p>
+<p><strong>Responsible AI</strong> describes the principles we want AI to follow: fairness, transparency, accountability, privacy, security, societal well-being and sustainability.</p>
+<p><strong>AI governance</strong> turns those principles into actual organizational processes, policies, controls and responsibilities.</p>
+<p>Think of driving:</p>
+<ul>
+<li>Responsible AI is the idea that people should drive safely and consider others.</li>
+<li>AI governance is the driving licence, traffic rules, vehicle inspections and enforcement that put safety into practice.</li>
+</ul>
+<p>The lecture recommends monitoring AI systems regularly, protecting data, including human judgment, auditing systems and training employees.</p>
+</section><div class="summary-takeaway"><p><strong>Theme 5 takeaway:</strong> AI should not simply be powerful or profitable. It must also be trustworthy, appropriately controlled and accountable to people.</p></div><section class="summary-bosch" id="bosch"><h2>Connection to the Bosch AI inspection project</h2><p>AI might miss genuine defects, falsely reject good parts or become unreliable when production changes. Human oversight, accountability and monitoring are essential.</p></section><div class="summary-footer-actions"><a href="theme5.html">Read the detailed Theme 5 lesson</a><a href="theme-summary1.html">Return to Theme 1 summary</a></div><p class="summary-disclaimer">The analogies are teaching examples for understanding the lecture slides, not quotations from the lecturer. This is a simplified companion to the detailed transcript-based lesson.</p><div class="footer">E7010N · Theme 5 · Simple summary</div></article>
+</div>
+</div>
+</main>
+<footer class="site-footer site-footer--compact">
+<div class="container">
+<p>Personal learning hub for the LTU Master Programme in Applied AI. Not an official website of Luleå University of Technology.</p>
+<p class="site-footer__links">
+<a href="../../../index.html"><i aria-hidden="true" class="fa-solid fa-sitemap"></i> Programme explorer</a>
+<a href="../../course.html?code=E7010N"><i aria-hidden="true" class="fa-solid fa-book-open"></i> Course hub</a>
+<a href="../index.html"><i aria-hidden="true" class="fa-solid fa-list"></i> Notes home</a>
+</p>
+</div>
+</footer>
+<script defer="" src="../../../assets/js/theme.js"></script>
+<script defer="" src="../../../assets/js/course-notes-nav.js"></script>
+<script defer="" src="../../../assets/js/course-notes-reading.js"></script>
+</body>
+</html>
